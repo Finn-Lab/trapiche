@@ -1,13 +1,82 @@
 {
-  "title": "Trapiche: biome prediction toolkit for metagenomic samples and studies",
+  "title": "Trapiche: Biome classification of metagenomic datasets using text and taxonomic profiles",
   "upload_type": "software",
   "license": "Apache-2.0",
-  "description": "Trapiche predicts biomes (multi-label, GOLD-based ecosystem ontology) from study text descriptions and taxonomic profiles. Models are retrieved from the Hugging Face Hub (microbiome-informatics).",
+  "description": "<p>Trapiche is an open-source framework that predicts biome lineages for metagenomic samples by combining taxonomic profiles with free text from study and sample descriptions. A language model fine-tuned on metagenomic study descriptions (BiomedBERT, formerly PubMedBERT, adapted to MGnify study descriptions) provides high-level biome predictions, which constrain a feed-forward neural network trained on Comm2Vec embeddings of microbial communities to resolve more specific biomes.</p><p>Trapiche classifies samples into the GOLD ecosystem classification (with minor modifications documented in the repository) and accepts MGnify-formatted SILVA and GTDB taxonomic outputs, covering both amplicon and shotgun datasets.</p><p>On an independent benchmark of 4,468 samples from 87 studies, Trapiche achieved an F1 score of 0.82, compared with 0.55 using taxonomy alone and 0.42 for ONN4MST. Applied to MGnify studies annotated only at the broadest ecosystem level, it assigned refined biome labels to 21,990 samples.</p><p>Models are retrieved from the Hugging Face Hub (<a href=\"https://huggingface.co/microbiome-informatics\">microbiome-informatics</a>). This archive is the version of the software described in the accompanying manuscript.</p>",
   "creators": [
-    {"name": "Sanchez Fragoso, Santiago", "affiliation": "EMBL-EBI"}
+    {
+      "name": "Sanchez, Santiago",
+      "affiliation": "European Molecular Biology Laboratory, European Bioinformatics Institute (EMBL-EBI)"
+    },
+    {
+      "name": "Camicia, Alexandra",
+      "affiliation": "European Molecular Biology Laboratory, European Bioinformatics Institute (EMBL-EBI)"
+    },
+    {
+      "name": "Beracochea, Martin",
+      "affiliation": "European Molecular Biology Laboratory, European Bioinformatics Institute (EMBL-EBI)"
+    },
+    {
+      "name": "Richardson, Lorna J.",
+      "affiliation": "European Molecular Biology Laboratory, European Bioinformatics Institute (EMBL-EBI)"
+    },
+    {
+      "name": "Finn, Robert D.",
+      "affiliation": "European Molecular Biology Laboratory, European Bioinformatics Institute (EMBL-EBI)"
+    }
   ],
-  "keywords": ["metagenomics", "biome classification", "MGnify", "language model"],
+  "keywords": [
+    "metagenomics",
+    "microbiome",
+    "biome classification",
+    "metadata annotation",
+    "GOLD ecosystem classification",
+    "MGnify",
+    "language models",
+    "BiomedBERT",
+    "Comm2Vec",
+    "Word2Vec",
+    "taxonomic profiles",
+    "multi-label classification",
+    "deep learning",
+    "FAIR data"
+  ],
   "related_identifiers": [
-    {"relation": "isSupplementTo", "identifier": "https://github.com/Finn-Lab/trapiche", "scheme": "url"}
-  ]
+    {
+      "identifier": "https://github.com/Finn-Lab/trapiche",
+      "relation": "isSupplementTo",
+      "resource_type": "software",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://huggingface.co/microbiome-informatics/BiomedBERT_mgnify_studies",
+      "relation": "requires",
+      "resource_type": "other",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://huggingface.co/microbiome-informatics/trapiche-biome-classifier-text",
+      "relation": "requires",
+      "resource_type": "other",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://huggingface.co/microbiome-informatics/trapiche-biome-classifier-taxonomy",
+      "relation": "requires",
+      "resource_type": "other",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://huggingface.co/microbiome-informatics/trapiche-biome-vectorizer-taxonomy",
+      "relation": "requires",
+      "resource_type": "other",
+      "scheme": "url"
+    }
+  ],
+  "grants": [
+    {
+      "id": "10.13039/501100000780::952914"
+    }
+  ],
+  "notes": "Developed by the Microbiome Informatics Team, EMBL-EBI, Wellcome Genome Campus, Hinxton, Cambridge CB10 1SD, UK. The FindingPheno project has received funding from the European Union's Horizon 2020 research and innovation programme under grant agreement No. 952914."
 }

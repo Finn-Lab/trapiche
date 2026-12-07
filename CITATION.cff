@@ -1,14 +1,24 @@
 cff-version: 1.2.0
 message: If you use Trapiche, please cite the software archive and the publication below.
-title: Trapiche
-abstract: Trapiche biome prediction toolkit for metagenomic samples and studies.
+title: "Trapiche: Biome classification of metagenomic datasets using text and taxonomic profiles"
+abstract: Trapiche predicts biome lineages for metagenomic samples by combining taxonomic profiles with free text from study and sample descriptions.
 type: software
 license: Apache-2.0
 repository-code: https://github.com/Finn-Lab/trapiche
+doi: 10.5281/zenodo.24934492
 authors:
-  - family-names: Sanchez Fragoso
+  - family-names: Sanchez
     given-names: Santiago
     affiliation: European Molecular Biology Laboratory, European Bioinformatics Institute (EMBL-EBI)
-  # TODO: add co-authors (with ORCIDs) in manuscript order
-# TODO: after the Zenodo release add:  doi: 10.5281/zenodo.XXXXXXX  (version DOI)
-# TODO: add preferred-citation with the manuscript DOI once available
+  - family-names: Camicia
+    given-names: Alexandra
+    affiliation: European Molecular Biology Laboratory, European Bioinformatics Institute (EMBL-EBI)
+  - family-names: Beracochea
+    given-names: Martin
+    affiliation: European Molecular Biology Laboratory, European Bioinformatics Institute (EMBL-EBI)
+  - family-names: Richardson
+    given-names: Lorna J.
+    affiliation: European Molecular Biology Laboratory, European Bioinformatics Institute (EMBL-EBI)
+  - family-names: Finn
+    given-names: Robert D.
+    affiliation: European Molecular Biology Laboratory, European Bioinformatics Institute (EMBL-EBI)
