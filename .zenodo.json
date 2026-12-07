@@ -1,0 +1,13 @@
+{
+  "title": "Trapiche: biome prediction toolkit for metagenomic samples and studies",
+  "upload_type": "software",
+  "license": "Apache-2.0",
+  "description": "Trapiche predicts biomes (multi-label, GOLD-based ecosystem ontology) from study text descriptions and taxonomic profiles. Models are retrieved from the Hugging Face Hub (microbiome-informatics).",
+  "creators": [
+    {"name": "Sanchez Fragoso, Santiago", "affiliation": "EMBL-EBI"}
+  ],
+  "keywords": ["metagenomics", "biome classification", "MGnify", "language model"],
+  "related_identifiers": [
+    {"relation": "isSupplementTo", "identifier": "https://github.com/Finn-Lab/trapiche", "scheme": "url"}
+  ]
+}

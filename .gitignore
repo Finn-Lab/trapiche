@@ -14,6 +14,7 @@ trapiche/_version.py
 !.gitignore
 !.pre-commit-config.yaml
 !.github
+!.zenodo.json
 
 ## GENERIC
 ### Python ###
