@@ -493,3 +493,7 @@ python -m unittest discover -s test -p 'test_*.py' -q
 ## Data and models
 
 Trapiche ships code only. Models used live in HugginFaceHub, and are downloaded by HF api.
+
+## License
+
+Trapiche is released under the [Apache License 2.0](LICENSE). Copyright 2026 EMBL - European Bioinformatics Institute.
